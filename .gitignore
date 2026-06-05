@@ -1,0 +1,29 @@
+# 由助理小虾创建 🦞
+
+# 忽略 Python __pycache__
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 忽略虚拟环境
+venv/
+ENV/
+.venv/
+
+# 忽略 IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 忽略配置文件
+*.pem
+*.key
+.env
+
+# 忽略操作系统文件
+.DS_Store
+Thumbs.db
+
+# 忽略日志文件
+*.log
